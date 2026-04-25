@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #5a8f2c;
+  padding: 30px 30px;
+  color: white;
+}
+
+.buttonHome {
+  border: 2px solid rgb(215, 215, 215);
+  padding: 7px 14px;
+  border-radius: 6px;
+}
+
+.buttonAbout {
+  border: 2px solid rgb(215, 215, 215);
+  padding: 7px 14px;
+  border-radius: 6px;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #f4f4f4;
+}
+
+.profile {
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  padding: 50px;
+  gap: 30px;
+  text-align: center;
+}
+
+.profile img {
+  width: 200px;
+  border-radius: 50%;
+}
+
+.profile-text {
+  text-align: center;
+  width: 100%;
+}
+
+footer {
+  text-align: center;
+  padding: 40px;
+  background-color: #eee;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .profile {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
